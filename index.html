@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abduljaleel AbdulSamad · Data Scientist & Data Analyst</title>
+<meta name="description" content="Data Scientist and Data Analyst. Excel, SQL, Power BI and Python projects on Nigerian business, economic, energy and environmental data.">
+<meta property="og:title" content="Abduljaleel AbdulSamad · Data Scientist & Data Analyst">
+<meta property="og:description" content="From business dashboards to research-grade models. Excel, SQL, Power BI, Python and machine learning.">
+<meta property="og:image" content="assets/img/portrait.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">Abduljaleel AbdulSamad</a>
+    <nav>
+      <a href="#analytics">Analytics</a>
+      <a href="#data-science">Data Science</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Data Scientist &amp; Data Analyst</p>
+      <h1>Turning data into <span class="accent">decisions</span> people can act on.</h1>
+      <p class="lede">I work across the full spectrum, from Excel models and SQL to Power BI dashboards and machine learning, in industry and academic research. I partner with industry and domain experts to turn their data into clear stories that drive decisions.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#analytics">View projects</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+      <ul class="tool-row" aria-label="Core tools">
+        <li>Excel</li><li>SQL</li><li>Power BI</li><li>Python</li><li>Machine Learning</li><li>NLP</li>
+      </ul>
+    </div>
+    <div class="portrait-wrap">
+      <img class="portrait" src="assets/img/portrait.jpg" alt="Portrait of Abduljaleel AbdulSamad" width="360" height="360">
+    </div>
+  </div>
+  <div class="wrap stats">
+    <div><strong>7</strong><span>end-to-end projects</span></div>
+    <div><strong>5+</strong><span>years working with data</span></div>
+    <div><strong>4</strong><span>tools: Excel, SQL, Power BI, Python</span></div>
+    <div><strong>2</strong><span>settings: industry and research</span></div>
+  </div>
+</section>
+
+<!-- ======================= ANALYTICS ======================= -->
+<section id="analytics" class="section">
+  <div class="wrap">
+    <p class="kicker">Analytics</p>
+    <h2>Business and economic analysis</h2>
+    <p class="section-lede">Dashboards and analyses built the way a business would use them: a clear question, clean data, and findings someone can act on.</p>
+
+    <article class="case">
+      <div class="case-media"><img src="assets/img/gadgethub-overview.png" alt="GadgetHub Power BI executive overview page" loading="lazy"></div>
+      <div class="case-body">
+        <div class="tags"><span class="tag tag-pbi">Power BI</span><span>DAX</span><span>Star schema</span><span>Time intelligence</span></div>
+        <h3>GadgetHub Operations Dashboard</h3>
+        <p class="case-sub">A four-page operations dashboard for a six-branch gadget retailer: sales, profitability, the sales team against target, and branch growth.</p>
+        <dl class="cpsi">
+          <div><dt>Challenge</dt><dd>The best-selling products weren't the most profitable, and leadership couldn't see which branches and reps were growing the business and which were discounting it away.</dd></div>
+          <div><dt>Approach</dt><dd>Built a star schema (sales, products, branches, reps, customers, targets, calendar) over 62k order lines, with 20+ DAX measures: year-on-year, YTD, % of target, discount rate, return rate, repeat customers and commission.</dd></div>
+          <div><dt>Impact</dt><dd>Shows that Lekki grew revenue 2.4× in two years and is now the top branch, while Kano's heavy discounting (8.6% on average) cut its margin to 7.5%. Accessories earn about 21% margin against laptops' 10%, and the star rep by revenue is also the second-heaviest discounter.</dd></div>
+        </dl>
+        <div class="links"><a href="https://github.com/ibuild-ai/gadgethub-powerbi">Repository</a><a href="https://github.com/ibuild-ai/gadgethub-powerbi/blob/main/images/GadgetHub.pdf">Report PDF</a><a href="https://medium.com/@abduljaleelabdulsamad/from-google-forms-to-boardroom-insights-how-we-built-a-sales-analytics-mvp-for-gadgethub-40a3ae2de478">v1 write-up (Medium)</a></div>
+      </div>
+    </article>
+
+    <article class="case reverse">
+      <div class="case-media"><img src="assets/img/economy-overview.png" alt="Nigeria Economic Pulse Power BI page" loading="lazy"></div>
+      <div class="case-body">
+        <div class="tags"><span class="tag tag-pbi">Power BI</span><span>World Bank API</span><span>DAX</span><span>Benchmarking</span></div>
+        <h3>Nigeria Economic Pulse</h3>
+        <p class="case-sub">A macroeconomic dashboard for Nigeria compared with Ghana, Kenya, Egypt and South Africa, 2000 to 2025.</p>
+        <dl class="cpsi">
+          <div><dt>Challenge</dt><dd>Headlines about inflation and the naira rarely show how far things have moved, or how Nigeria compares with its peers.</dd></div>
+          <div><dt>Approach</dt><dd>Pulled 12 World Bank indicators through the API, reshaped them into a country-year model, and wrote DAX that responds to a year slicer and benchmarks Nigeria against four peers.</dd></div>
+          <div><dt>Impact</dt><dd>The naira went from ₦192 to ₦1,518 per US dollar between 2015 and 2025. Inflation peaked at 33% in 2024, and GDP per person in dollars more than halved, from $2,586 to $1,224.</dd></div>
+        </dl>
+        <div class="links"><a href="https://github.com/ibuild-ai/nigeria-economic-pulse-powerbi">Repository</a><a href="https://github.com/ibuild-ai/nigeria-economic-pulse-powerbi/blob/main/images/NigeriaEconomicPulse.pdf">Report PDF</a></div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="case-media"><img src="assets/img/excel-dashboard.png" alt="Nigeria Food Price Monitor Excel dashboard" loading="lazy"></div>
+      <div class="case-body">
+        <div class="tags"><span class="tag tag-xl">Excel</span><span>AVERAGEIFS</span><span>Dynamic charts</span><span>Data validation</span></div>
+        <h3>Nigeria Food Price Monitor</h3>
+        <p class="case-sub">An interactive Excel dashboard tracking 26 staple foods in North-East Nigeria before and after the 2023 fuel subsidy removal.</p>
+        <dl class="cpsi">
+          <div><dt>Challenge</dt><dd>Households and aid planners needed to see how fast food was getting more expensive, and which staples were driving it.</dd></div>
+          <div><dt>Approach</dt><dd>Turned WFP market data into a structured Excel Table and built everything else as live formulas: drop-down selectors, KPI cards, a year-on-year heatmap, a ranking table and an editable food-basket model.</dd></div>
+          <div><dt>Impact</dt><dd>An 8-item food basket cost more than 5× as much in 2025 as in 2019 (₦3,717 → ₦20,063). Local rice is up 61% since May 2023, and 2024 alone added 80–200% to most staples.</dd></div>
+        </dl>
+        <div class="links"><a href="https://github.com/ibuild-ai/nigeria-food-price-monitor">Repository</a><a href="https://github.com/ibuild-ai/nigeria-food-price-monitor/raw/main/Nigeria_Food_Price_Monitor.xlsx">Download workbook</a></div>
+      </div>
+    </article>
+
+    <article class="case reverse">
+      <div class="case-media sql-card" aria-label="Sample SQL query and result">
+<pre><code><span class="c">-- Longest run of days above the WHO limit</span>
+<span class="k">WITH</span> islands <span class="k">AS</span> (
+  <span class="k">SELECT</span> *, julianday(day) -
+    <span class="f">ROW_NUMBER</span>() <span class="k">OVER</span> (
+      <span class="k">PARTITION BY</span> city_id <span class="k">ORDER BY</span> day) <span class="k">AS</span> grp
+  <span class="k">FROM</span> over_limit
+)
+<span class="k">SELECT</span> city, <span class="f">MIN</span>(day), <span class="f">MAX</span>(day), <span class="f">COUNT</span>(*) <span class="k">AS</span> days
+<span class="k">FROM</span> islands <span class="k">JOIN</span> cities <span class="k">USING</span> (city_id)
+<span class="k">GROUP BY</span> city_id, grp <span class="k">ORDER BY</span> days <span class="k">DESC</span>;</code></pre>
+        <table class="mini">
+          <thead><tr><th>City</th><th>Mean PM2.5</th><th>× WHO</th><th>Days over limit</th></tr></thead>
+          <tbody>
+            <tr><td>Abuja</td><td>39.4</td><td>7.9×</td><td>99%</td></tr>
+            <tr><td>Benin City</td><td>34.1</td><td>6.8×</td><td>99%</td></tr>
+            <tr><td>Lagos</td><td>31.2</td><td>6.2×</td><td>84%</td></tr>
+            <tr><td>Osogbo</td><td>27.0</td><td>5.4×</td><td>91%</td></tr>
+            <tr><td>Anyigba (rural)</td><td>11.5</td><td>2.3×</td><td>22%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="case-body">
+        <div class="tags"><span class="tag tag-sql">SQL</span><span>CTEs</span><span>Window functions</span><span>Data modelling</span></div>
+        <h3>Nigerian Urban Air Quality: SQL Analysis</h3>
+        <p class="case-sub">Ten questions answered in SQL over 87,600 hourly sensor readings from five Nigerian cities.</p>
+        <dl class="cpsi">
+          <div><dt>Challenge</dt><dd>Turn a raw two-year sensor record into answers a city health officer could use: where, when and how badly the air breaks WHO limits.</dd></div>
+          <div><dt>Approach</dt><dd>Designed a relational schema with reference tables for the WHO and AQI limits, then wrote queries using CTEs, window functions, gaps-and-islands, rolling windows, range joins and conditional pivots.</dd></div>
+          <div><dt>Impact</dt><dd>Every city is 5–8× above the WHO annual guideline. The Harmattan doubles pollution, mornings are the worst time to be outdoors, and Lagos went 83 days in a row over the daily limit.</dd></div>
+        </dl>
+        <div class="links"><a href="https://github.com/ibuild-ai/nigeria-air-quality-sql">Repository</a><a href="https://github.com/ibuild-ai/nigeria-air-quality-sql/blob/main/RESULTS.md">All queries and results</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ======================= DATA SCIENCE ======================= -->
+<section id="data-science" class="section alt">
+  <div class="wrap">
+    <p class="kicker">Data Science</p>
+    <h2>Machine learning and research</h2>
+    <p class="section-lede">Models built with researchers and engineers, evaluated rigorously, and shipped as tools people can use.</p>
+
+    <div class="grid3">
+      <article class="card">
+        <img src="assets/img/sama.jpg" alt="Sama air quality observatory app" loading="lazy">
+        <div class="card-body">
+          <div class="tags"><span class="tag tag-py">Python</span><span>Forecasting</span><span>Streamlit</span></div>
+          <h3>Sama: Nigeria Air Quality Observatory</h3>
+          <p>An interactive observatory and forecasting lab for PM2.5 in five cities, built on a peer-reviewed study's sensor record. It compares urban and rural air and forecasts next-day air quality against strong baselines.</p>
+          <div class="links"><a href="https://sama-aqi-nigeria.streamlit.app/">Live app</a><a href="https://github.com/ibuild-ai/sama-aqi-nigeria">Repository</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/img/faultline.jpg" alt="Faultline grid stability app" loading="lazy">
+        <div class="card-body">
+          <div class="tags"><span class="tag tag-py">Python</span><span>Classification</span><span>Power systems</span></div>
+          <h3>Faultline: Grid Stability Lab</h3>
+          <p>A collaboration with an electrical engineer: an audit of PSS/E fault simulations on the IEEE 39-bus system, and ML models that predict load shedding, evaluated with metrics suited to rare events.</p>
+          <div class="links"><a href="https://faultline-grid-stability.streamlit.app/">Live app</a><a href="https://github.com/ibuild-ai/faultline-grid-stability">Repository</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/img/nlp.png" alt="Gadget review NLP analysis chart" loading="lazy">
+        <div class="card-body">
+          <div class="tags"><span class="tag tag-py">NLP</span><span>scikit-learn</span><span>Text classification</span></div>
+          <h3>Gadget Review Intelligence</h3>
+          <p id="nlp-summary">A sentiment classifier (73% accuracy against a 48% baseline) and complaint-driver analysis on 21,704 gadget reviews. Poor after-sales support appears 3.1× more often in 1–2 star reviews than in 4–5 star ones, a bigger driver than any product fault.</p>
+          <div class="links"><a href="https://github.com/ibuild-ai/gadget-review-nlp">Repository</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= SKILLS ======================= -->
+<section id="skills" class="section">
+  <div class="wrap">
+    <p class="kicker">Skills</p>
+    <h2>What I bring to a team</h2>
+    <div class="skills">
+      <div><h3>Analysis &amp; BI</h3><ul><li>Power BI: data modelling, DAX, time intelligence</li><li>Excel: advanced formulas, dashboards, what-if models</li><li>SQL: CTEs, window functions, data modelling</li><li>KPI design and stakeholder reporting</li></ul></div>
+      <div><h3>Data Science</h3><ul><li>Python: pandas, scikit-learn, statsmodels</li><li>Forecasting, classification, NLP</li><li>Rigorous evaluation and baselines</li><li>Streamlit apps and deployment</li></ul></div>
+      <div><h3>Research &amp; Collaboration</h3><ul><li>Working with domain experts (engineering, health, environment)</li><li>Research data analysis and reporting</li><li>Data storytelling for non-technical audiences</li><li>Product thinking from technical product management</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CONTACT ======================= -->
+<section id="contact" class="section contact">
+  <div class="wrap contact-inner">
+    <div>
+      <p class="kicker light">Let's work together</p>
+      <h2>Have data that needs a story?</h2>
+      <p class="section-lede light">I'm open to data analyst and data scientist roles, and to collaborating with industry and domain experts on research and real-world data projects.</p>
+    </div>
+    <div class="contact-actions">
+      <a class="btn btn-primary" href="mailto:abduljaleel_abdulsamad@yahoo.com">Send an email</a>
+      <a class="btn btn-ghost light" href="https://www.linkedin.com/in/ibuild-ai">LinkedIn</a>
+      <a class="btn btn-ghost light" href="https://github.com/ibuild-ai">GitHub</a>
+      <a class="btn btn-ghost light" href="https://medium.com/@abduljaleelabdulsamad">Medium</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><div class="wrap">© 2026 Abduljaleel AbdulSamad · Built with plain HTML and CSS</div></footer>
+</body>
+</html>
