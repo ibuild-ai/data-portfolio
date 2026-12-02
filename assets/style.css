@@ -27,9 +27,9 @@ a { color: var(--navy); }
 .wrap { width: min(1160px, 100% - 32px); margin-inline: auto; }
 
 /* nav */
-.nav { position: sticky; top: 0; z-index: 10; background: rgba(15, 42, 68, 0.96); backdrop-filter: blur(8px); }
+.nav { position: sticky; top: 0; z-index: 10; background: var(--navy); }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; }
-.brand { color: #fff; font-weight: 700; text-decoration: none; letter-spacing: -0.01em; white-space: nowrap; }
+.brand { color: var(--navy); font-weight: 700; text-decoration: none; letter-spacing: -0.01em; white-space: nowrap; }
 .nav nav { display: flex; gap: 20px; align-items: center; }
 .nav nav a { color: #c9d4e0; text-decoration: none; font-size: 0.92rem; font-weight: 500; }
 .nav nav a:hover { color: #fff; }
@@ -136,6 +136,3 @@ h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); letter-spacing: -0.02em; margin: 0 0
 .case-media.pending { min-height: 260px; display: grid; place-items: center; background: linear-gradient(135deg, var(--navy), var(--navy-2)); }
 .case-media.pending::before { content: "Power BI report"; color: #fff; font-weight: 700; font-size: 1.3rem; letter-spacing: -0.01em; }
 
-.cv-links { flex-basis: 100%; margin: 6px 0 0; text-align: right; color: #c9d4e0; font-size: 0.92rem; }
-.cv-links a { color: #ffb877; }
-@media (max-width: 900px) { .cv-links { text-align: left; } }
