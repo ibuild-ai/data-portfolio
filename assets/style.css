@@ -29,7 +29,7 @@ a { color: var(--navy); }
 /* nav */
 .nav { position: sticky; top: 0; z-index: 10; background: var(--navy); }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; }
-.brand { color: var(--navy); font-weight: 700; text-decoration: none; letter-spacing: -0.01em; white-space: nowrap; }
+.brand { color: #fff; font-weight: 700; text-decoration: none; letter-spacing: -0.01em; white-space: nowrap; }
 .nav nav { display: flex; gap: 20px; align-items: center; }
 .nav nav a { color: #c9d4e0; text-decoration: none; font-size: 0.92rem; font-weight: 500; }
 .nav nav a:hover { color: #fff; }
